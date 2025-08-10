@@ -1,0 +1,51 @@
+[
+    {
+        "id": 1,
+        "name":" BULBS",
+        "price": 20,
+        "image": "image/bulbs.png"
+    },
+    {
+        "id": 2,
+        "name":" BUZZER",
+        "price": 25,
+        "image": "image/buzzer.png"
+    },
+    {
+        "id": 3,
+        "name":" FLASHER",
+        "price": 29,
+        "image": "image/flasher.png"
+    },
+    {
+        "id": 4,
+        "name":" FUSE BOX",
+        "price": 20,
+        "image": "image/fuse-box-ape.png"
+    },
+    {
+        "id": 5,
+        "name":" HARNESS",
+        "price": 30,
+        "image": "image/harness.png"
+    },
+    {
+        "id": 6,
+        "name":" MELODY MAKER",
+        "price": 20,
+        "image": "image/melody maker.png"
+    },
+    {
+        "id": 7,
+        "name":" PARKING LIGHTS",
+        "price": 20,
+        "image": "image/parking lights.png"
+    },
+    {
+        "id": 8,
+        "name":" TIMER",
+        "price": 20,
+        "image": "image/timer.png"
+    }
+
+]
